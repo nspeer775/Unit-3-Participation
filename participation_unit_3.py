@@ -12,5 +12,7 @@ dragon_name: list[str] = ['Chiodrail', 'Cydri', 'Boseil', 'Gaemmelth', 'Taydy', 
 dragon_title: list[str] = ['The Voiceless One', 'The Calm', 'The Mammoth', 'The Powerful One', 'The Redeemer', 'Protector Of The Sky', 'The Firestarter']
 
 # Create variables to store a randomly chosen name and title
-chosen_dragon_name = random.choice(dragon_name)
-chosen_dragon_title = random.choice(dragon_title)
+chosen_dragon_name = dragon_name.pop(random.choice(dragon_name))
+chosen_dragon_title = dragon_title.pop(random.choice(dragon_title))
+
+print(f'Your Dragon name is: {chosen_dragon_name} {chosen_dragon_title}.')
